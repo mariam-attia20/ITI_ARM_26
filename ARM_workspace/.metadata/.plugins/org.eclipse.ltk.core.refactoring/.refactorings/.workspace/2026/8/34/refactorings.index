@@ -1,2 +1,7 @@
 1786968175922	Delete resource 'ITI_ARM/Drivers/MCAL/RCC/RCC_prv.h'
 1786968252186	Delete resource 'ITI_ARM/Drivers/MCAL/RCC'
+1787033959036	Delete 4 resources
+1787203545763	Delete resource 'ITI_ARM/src/APP/Switch.c'
+1787398484462	Delete resource 'ITI_ARM/src/MCAL/NVIC/NVIC_int.h'
+1787414796330	Delete resource 'ITI_ARM/src/MCAL/GPIO/GPIO_cfg.h'
+1787488282647	Delete resource 'TEST_m3/Debug'

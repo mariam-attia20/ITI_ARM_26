@@ -1,0 +1,40 @@
+/*
+ * TFT_prg.c
+ *
+ *  Created on: 3 Sep 2026
+ *      Author: LOQ
+ */
+#include "../../LIB/BIT_MATH.h"
+#include "../../LIB/STD_TYPES.h"
+#include "../../MCAL/GPIO/GPIO_int.h"
+#include "../../MCAL/SPI/SPI_int.h"
+#include "../../MCAL/SYSTICK/SYSTICK_int.h"
+
+#include "TFT_int.h"
+
+GPIOx_PinConfig_t TFT_RST_PIN={
+		.Port = GPIO_PORTA,
+		.Pin = GPIO_PIN0,
+		.Mode =  GPIO_MODE_OUTPUT ,
+		.Speed = GPIO_SPEED_HIGH ,
+		.OutputType = GPIO_OT_PUSHPULL,
+};
+
+GPIOx_PinConfig_t TFT_A0_PIN={
+		.Port = GPIO_PORTA,
+		.Pin = GPIO_PIN1,
+		.Mode =  GPIO_MODE_OUTPUT ,
+		.Speed = GPIO_SPEED_HIGH ,
+		.OutputType = GPIO_OT_PUSHPULL,
+};
+
+void HTFT_vReset(void)
+{
+
+}
+void HTFT_vInt(void);
+void HTFT_vShowImage(const u16 A_u16ImagArr[], u16 A_u16ImagSize);
+void HTFT_vWriteCmd(u8 A_cmd);
+void HTFT_vWriteData(u8 A_Data);
+
+

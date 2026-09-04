@@ -1,0 +1,29 @@
+/*
+ * DAC_int.c
+ *
+ *  Created on: 30 Aug 2026
+ *      Author: LOQ
+ */
+
+#include "../../LIB/STD_TYPES.h"
+#include "../../LIB/BIT_MATH.h"
+
+#include "DAC_int.h"
+
+
+void HDAC_vInit(GPIOx_PinConfig_t *A_xPins , u8 A_u8PinsNo)
+{
+	for(u8 i = 0; i<A_u8PinsNo ; i++)
+	{
+		MGPIO_vPinInit(&A_xPins);
+	}
+	MYSYSTICK_CFG_T STK_cfg = {
+			.InterLruptEnable =  INT_ENABLE ;
+			.CLK_SRC = CLK_SRC_AHB_8 ;
+	};
+
+}
+
+void HDAC_vSendSample(const u8 *A_u8Ptr , u32 A_u32Index);
+
+

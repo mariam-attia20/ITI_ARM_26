@@ -1,0 +1,26 @@
+/*
+ * TFT_app.c
+ *
+ *  Created on: 3 Sep 2026
+ *      Author: LOQ
+ */
+
+#include "../LIB/BIT_MATH.h"
+#include "../LIB/STD_TYPES.h"
+
+#include "../MCAL/GPIO/GPIO_int.h"
+#include "../MCAL/RCC/RCC_int.h"
+#include "../MCAL/NVIC/NVIC_int.h"
+#include "../MCAL/EXTI/EXTI_int.h"
+#include "../MCAL/SPI/SPI_int.h"
+#include "../MCAL/SYSTICK/SYSTICK_int.h"
+
+void main(void)
+{
+
+}
+
+
+
+
+

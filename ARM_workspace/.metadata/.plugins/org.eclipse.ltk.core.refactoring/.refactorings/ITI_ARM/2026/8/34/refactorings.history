@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename resource &apos;ITI_ARM/src/MCAL/NVIC/NVIC_prg.h&apos; to &apos;NVIC_prg.c&apos;" description="Rename resource &apos;NVIC_prg.h&apos;" flags="7" id="org.eclipse.ltk.core.refactoring.rename.resource" input="src/MCAL/NVIC/NVIC_prg.h" name="NVIC_prg.c" stamp="1787396428294" updateReferences="true"/>
+</session>

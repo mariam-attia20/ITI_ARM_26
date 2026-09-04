@@ -28,7 +28,11 @@ CPP_DEPS :=
 # Every subdirectory with source files must be described here
 SUBDIRS := \
 src/APP \
+src/MCAL/EXTI \
+src/MCAL/GPIO \
+src/MCAL/NVIC \
 src/MCAL/RCC \
+src/MCAL/SYS_CFG \
 system/src/cmsis \
 system/src/cortexm \
 system/src/diag \

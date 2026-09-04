@@ -1,0 +1,31 @@
+/*
+ * UART_prv.h
+ *
+ *  Created on: 31 Aug 2026
+ *      Author: LOQ
+ */
+
+#ifndef MCAL_UART_UART_PRV_H_
+#define MCAL_UART_UART_PRV_H_
+
+#define USART1_BASE_ADDRESS    0x400113FF
+#define USART2_BASE_ADDRESS    0x400047FF
+#define USART6_BASE_ADDRESS    0x4001 17FF
+
+typedef struct{
+	USART_SR;
+	USART_DR;
+	USART_BRR;
+	USART_CR1;
+	USART_CR2;
+	USART_CR3;
+	USART_GTPR;
+
+}UART_MemMap_t;
+
+#define USART1 ((volatile UART_MemMap_t*)(USART1_BASE_ADDRESS))
+#define USART2 ((volatile UART_MemMap_t*)(USART2_BASE_ADDRESS))
+#define USART6 ((volatile UART_MemMap_t*)(USART6_BASE_ADDRESS))
+
+
+#endif /* MCAL_UART_UART_PRV_H_ */

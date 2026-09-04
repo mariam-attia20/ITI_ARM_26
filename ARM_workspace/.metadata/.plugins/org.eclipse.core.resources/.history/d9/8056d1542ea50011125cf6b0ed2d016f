@@ -1,0 +1,52 @@
+/*
+ * USART_APP.c
+ *
+ *  Created on: 31 Aug 2026
+ *      Author: LOQ
+ */
+
+#include "../LIB/STD_TYPES.h"
+#include "../LIB/BIT_MATH.h"
+
+#include "../MCAL/RCC/RCC_int.h"
+#include "../MCAL/SYSTICK/SYSTICK_int.h"
+#include "../MCAL/GPIO/GPIO_int.h"
+#include "../MCAL/UART/UART_int.h"
+#include "../"
+
+void main(void)
+{
+	MRCC_vInit();
+	MRCC_vEnableClk(RCC_APB2, GPIO_PORTA);
+	MRCC_vEnableClk(RCC_APB2, 14);
+
+	GPIOx_PinConfig_t TX={
+			.Port= GPIO_PORTA,
+			.Pin = GPIO_PIN9 ,
+			.Mode = GPIO_MODE_ALF,
+			.Speed = GPIO_SPEED_2MHZ,
+			.OutputType = GPIO_OT_PUSHPULL
+
+	};
+	MGPIO_vPinInit(&TX);
+
+	GPIOx_PinConfig_t RX={
+				.Port= GPIO_PORTA,
+				.Pin = GPIO_PIN10 ,
+				.Mode = GPIO_MODE_ALF,
+				.Speed = GPIO_SPEED_2MHZ,
+				.OutputType = GPIO_OT_PUSHPULL
+
+		};
+	MGPIO_vPinInit(&RX);
+
+	while(1)
+	{
+		MUART_vSendData('M');
+
+		MUART_vSendData('I');
+		MUART_vSendData('A');
+
+	}
+}
+
