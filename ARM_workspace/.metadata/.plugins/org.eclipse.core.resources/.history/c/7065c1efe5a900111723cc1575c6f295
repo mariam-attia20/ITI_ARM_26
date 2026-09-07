@@ -1,0 +1,85 @@
+/*
+ * DMA_prg.c
+ *
+ *  Created on: 6 Sep 2026
+ *      Author: LOQ
+ */
+#include "../../LIB/STD_TYPES.h"
+#include "../../LIB/BIT_MATH.h"
+
+#include "DMA_prv.h"
+#include "DMA_int.h"
+
+static void (*G_Fptr[8])(void) = {NULL};
+
+void MDMA_vInit(u8 A_u8ChannelID)
+{
+	//stream disable
+	CLR_BIT(DMA1->Ch[A_u8ChannelID].CCR , 0);
+
+	//memory to memory
+	SET_BIT(DMA1->Ch[A_u8ChannelID].CCR , 4);
+	SET_BIT(DMA1->Ch[A_u8ChannelID].CCR , 14);
+
+      //source / distenation increament
+	SET_BIT(DMA1->Ch[A_u8ChannelID].CCR , 7);
+	SET_BIT(DMA1->Ch[A_u8ChannelID].CCR , 6);
+
+	//enable interrupt
+	SET_BIT(DMA1->Ch[A_u8ChannelID].CCR , 0);
+
+}
+
+void  MDMA2_vSetChannelCfg(
+u8 A_u8StreamID,
+u32 *A_u32SourceAddr,
+u32 *A_u32DestAddr,
+Size_t A_xPSize,
+Size_t A_xMSize,
+u16 A_u16BlockSize,
+Threshold_t A_xThreshold
+)
+{
+	//set source and distenation address
+	DMA1->Ch[A_u8StreamID].CPAR = (u32)A_u32SourceAddr;
+	DMA1->Ch[A_u8StreamID].CMAR =(u32) A_u32DestAddr;
+
+	// select size
+	DMA1->Ch[A_u8StreamID].CCR &= ~(0b1111<< 11);
+	DMA1->Ch[A_u8StreamID].CCR |= (A_xPSize<< 11);
+	DMA1->Ch[A_u8StreamID].CCR |= (A_xMSize<< 13);
+
+	//select clock size
+	DMA1->Ch[A_u8StreamID].CNDTR  = A_u16BlockSize ;
+
+	//thereshold selection
+	DMA1->Ch[A_u8StreamID].CCR &= ~(0b11);
+	DMA1->Ch[A_u8StreamID].CCR |= (A_xThreshold);
+
+}
+
+void MDMA2_vEnableStream(u8 A_u8StreamID)
+{
+	SET_BIT(DMA1->Ch[A_u8StreamID].CCR , 0);
+
+
+}
+
+void MDM2_vCallBack(u8 A_u8StreamID , void (*A_xFptr)(void))
+{
+	G_Fptr[A_u8StreamID] = A_xFptr;
+
+}
+//handeler
+DMA2_Channel1_IRQHandler(void)
+{
+	if(G_Fptr[0] != NULL)
+	{
+		G_Fptr[0]();
+	}
+	DMA2->IFCR =(1U <<0)| (1U <<2) |(1U <<3)|(1U <<4)|(1U <<5) ;
+}
+
+
+
+

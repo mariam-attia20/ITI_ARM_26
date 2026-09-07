@@ -1,0 +1,36 @@
+/*
+ * DMA_prv.h
+ *
+ *  Created on: 6 Sep 2026
+ *      Author: LOQ
+ */
+
+#ifndef MCAL_DMA_DMA_PRV_H_
+#define MCAL_DMA_DMA_PRV_H_
+
+
+#define DMA1_BASE_ADDRESS 0x40020000U
+#define DMA2_BASE_ADDRESS 0x40020400U
+
+typedef struct{
+	u32 CCR;
+	u32 CNDTR;
+	u32 CPAR;
+	u32 CMAR;
+}DMA_Stream_t;
+
+
+typedef struct{
+	u32 ISR;
+	u32 IFCR;
+	DMA_Stream_t Str[8];
+
+}DMA_MemMap_t;
+
+
+#define DMA1 ((volatile DMA_MemMap_t*)(DMA1_BASE_ADDRESS))
+#define DMA2 ((volatile DMA_MemMap_t*)(DMA2_BASE_ADDRESS))
+
+
+
+#endif /* MCAL_DMA_DMA_PRV_H_ */

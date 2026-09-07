@@ -1,4 +1,4 @@
-14:23:53 **** Incremental Build of configuration Debug for project ITI_ARM ****
+09:19:05 **** Incremental Build of configuration Debug for project ITI_ARM ****
 make all 
 Invoking: Cross ARM GNU Print Size
 arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
@@ -7,5 +7,5 @@ arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
 Finished building: ITI_ARM.siz
  
 
-14:23:53 Build Finished (took 327ms)
+09:19:06 Build Finished (took 305ms)
 

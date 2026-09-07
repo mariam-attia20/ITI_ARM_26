@@ -26,6 +26,7 @@ void MUART_vDisable_RX_Interrupt(void);
 //todo
 void MUSART_vSendString(char* A_u8PtrStr);
 void MUART_vSendStg(u8 * A_u8PtrData );
+u8*  MUART_vReceiveString(void);
 
 
 #endif /* MCAL_UART_UART_INT_H_ */

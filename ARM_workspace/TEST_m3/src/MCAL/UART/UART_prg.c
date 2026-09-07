@@ -55,7 +55,7 @@ void MUART_vSendData(u8 A_Data)
 
 void MUART_vSendStg(u8 * A_u8PtrData )
 {
-	if(G_u8PtrData[G_u8Indx] == '\0'){
+	if(G_u8PtrData == NULL){
 
 		G_u8PtrData = A_u8PtrData;
 		G_u8Indx= 0;
@@ -79,6 +79,24 @@ u8 MUART_u8ReceiveData(void)
 	return USART1->DR ;
 
 }
+
+u8*  MUART_vReceiveString(void)
+{
+	u8 L_u8index = 0;
+	u8 ch = MUART_u8ReceiveData()  ;
+
+	while(ch != '\r' && ch != '\n')
+	{
+		G_Buffer[L_u8index++] = ch;
+//		L_u8index++;
+//		i++ ---> take the value then increace it
+//		++i---> increace the value then take it
+		ch = MUART_u8ReceiveData();
+	}
+	G_Buffer[L_u8index] = '\0';
+	return G_Buffer;
+}
+
 
 void MUART_vEnable_TX_Interrupt(void)
 {
@@ -118,6 +136,8 @@ void USART1_IRQHandler(void)
 	   }else{
 		   MUART_vDisable_TX_Interrupt();
 		   MUART_vEnable_TC_Interrupt();
+		   // to make it empty
+		   G_u8PtrData = NULL ;
 	   }
 	}
 	if( ((GET_BIT(USART1->SR , 6))==1) && (GET_BIT(USART1 ->CR1 , 6)==1))

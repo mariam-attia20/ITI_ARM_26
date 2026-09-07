@@ -1,0 +1,52 @@
+/*
+ * DMA_prg.c
+ *
+ *  Created on: 6 Sep 2026
+ *      Author: LOQ
+ */
+#include "../../LIB/STD_TYPES.h"
+#include "../../LIB/BIT_MATH.h"
+
+#include "DMA_prv.h"
+#include "DMA_int.h"
+
+void MDMA2_vInit(u8 A_u8StreamID)
+{
+	//stream disable
+	CLR_BIT(DMA2->Str[A_u8StreamID].CCR , 0);
+
+	//memory to memory
+	SET_BIT(DMA2->Str[A_u8StreamID].CCR , 4);
+	SET_BIT(DMA2->Str[A_u8StreamID].CCR , 14);
+
+
+
+}
+
+void  MDMA2_vSetStreanCfg(
+u8 A_u8StreamID,
+u32 *A_u32SourceAddr,
+u32 *A_u32DestAddr,
+Size_t A_xPSize,
+Size_t A_xMSize,
+u16 A_u16BlockSize,
+Threshold_t A_xThreshold
+)
+{
+
+}
+
+void MDMA2_vEnableStream(u8 A_u8StreamID)
+{
+
+}
+
+void MDM2_vCallBack(u8 A_u8StreamID , void (*A_xFptr)(void))
+{
+
+}
+
+
+
+
+

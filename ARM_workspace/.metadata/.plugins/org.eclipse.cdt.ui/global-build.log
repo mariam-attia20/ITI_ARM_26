@@ -608,3 +608,987 @@ arm-none-eabi-size --format=berkeley "TEST_m3.elf"
    7259	    192	    500	   7951	   1f0f	TEST_m3.elf
 Finished building: TEST_m3.siz
  
+11:48:39 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+11:48:40 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/DMA/DMA_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/DMA/DMA_prg.d" -MT"src/MCAL/DMA/DMA_prg.o" -c -o "src/MCAL/DMA/DMA_prg.o" "../src/MCAL/DMA/DMA_prg.c"
+In file included from ../src/MCAL/DMA/DMA_prg.c:8:0:
+../src/MCAL/DMA/DMA_prg.c: In function 'MDMA2_vInit':
+../src/MCAL/DMA/DMA_prg.c:16:20: error: 'vA_u8StreamID' undeclared (first use in this function); did you mean 'A_u8StreamID'?
+  CLR_BIT(DMA2->Str[vA_u8StreamID].CCR , 0);
+                    ^
+../src/MCAL/DMA/../../LIB/BIT_MATH.h:10:36: note: in definition of macro 'CLR_BIT'
+ #define CLR_BIT(reg,bitN)        ((reg) &= (~(1U << (bitN) )))
+                                    ^~~
+../src/MCAL/DMA/DMA_prg.c:16:20: note: each undeclared identifier is reported only once for each function it appears in
+  CLR_BIT(DMA2->Str[vA_u8StreamID].CCR , 0);
+                    ^
+../src/MCAL/DMA/../../LIB/BIT_MATH.h:10:36: note: in definition of macro 'CLR_BIT'
+ #define CLR_BIT(reg,bitN)        ((reg) &= (~(1U << (bitN) )))
+                                    ^~~
+../src/MCAL/DMA/DMA_prg.c:13:21: warning: unused parameter 'A_u8StreamID' [-Wunused-parameter]
+ void MDMA2_vInit(u8 A_u8StreamID)
+                     ^~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c: In function 'MDMA2_vSetStreanCfg':
+../src/MCAL/DMA/DMA_prg.c:21:4: warning: unused parameter 'A_u8StreamID' [-Wunused-parameter]
+ u8 A_u8StreamID,
+    ^~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:22:6: warning: unused parameter 'A_u32SourceAddr' [-Wunused-parameter]
+ u32 *A_u32SourceAddr,
+      ^~~~~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:23:6: warning: unused parameter 'A_u32DestAddr' [-Wunused-parameter]
+ u32 *A_u32DestAddr,
+      ^~~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:24:8: warning: unused parameter 'A_xPSize' [-Wunused-parameter]
+ Size_t A_xPSize,
+        ^~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:25:8: warning: unused parameter 'A_xMSize' [-Wunused-parameter]
+ Size_t A_xMSize,
+        ^~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:26:5: warning: unused parameter 'A_u16BlockSize' [-Wunused-parameter]
+ u16 A_u16BlockSize,
+     ^~~~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:27:13: warning: unused parameter 'A_xThreshold' [-Wunused-parameter]
+ Threshold_t A_xThreshold
+             ^~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c: In function 'MDMA2_vEnableStream':
+../src/MCAL/DMA/DMA_prg.c:33:29: warning: unused parameter 'A_u8StreamID' [-Wunused-parameter]
+ void MDMA2_vEnableStream(u8 A_u8StreamID)
+                             ^~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c: In function 'MDM2_vCallBack':
+../src/MCAL/DMA/DMA_prg.c:38:24: warning: unused parameter 'A_u8StreamID' [-Wunused-parameter]
+ void MDM2_vCallBack(u8 A_u8StreamID , void (*A_xFptr)(void))
+                        ^~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:38:46: warning: unused parameter 'A_xFptr' [-Wunused-parameter]
+ void MDM2_vCallBack(u8 A_u8StreamID , void (*A_xFptr)(void))
+                                              ^~~~~~~
+make: *** [src/MCAL/DMA/subdir.mk:20: src/MCAL/DMA/DMA_prg.o] Error 1
+11:53:25 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+11:53:26 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/DMA/DMA_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/DMA/DMA_prg.d" -MT"src/MCAL/DMA/DMA_prg.o" -c -o "src/MCAL/DMA/DMA_prg.o" "../src/MCAL/DMA/DMA_prg.c"
+../src/MCAL/DMA/DMA_prg.c: In function 'MDMA2_vSetStreanCfg':
+../src/MCAL/DMA/DMA_prg.c:27:4: warning: unused parameter 'A_u8StreamID' [-Wunused-parameter]
+ u8 A_u8StreamID,
+    ^~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:28:6: warning: unused parameter 'A_u32SourceAddr' [-Wunused-parameter]
+ u32 *A_u32SourceAddr,
+      ^~~~~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:29:6: warning: unused parameter 'A_u32DestAddr' [-Wunused-parameter]
+ u32 *A_u32DestAddr,
+      ^~~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:30:8: warning: unused parameter 'A_xPSize' [-Wunused-parameter]
+ Size_t A_xPSize,
+        ^~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:31:8: warning: unused parameter 'A_xMSize' [-Wunused-parameter]
+ Size_t A_xMSize,
+        ^~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:32:5: warning: unused parameter 'A_u16BlockSize' [-Wunused-parameter]
+ u16 A_u16BlockSize,
+     ^~~~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:33:13: warning: unused parameter 'A_xThreshold' [-Wunused-parameter]
+ Threshold_t A_xThreshold
+             ^~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c: In function 'MDMA2_vEnableStream':
+../src/MCAL/DMA/DMA_prg.c:39:29: warning: unused parameter 'A_u8StreamID' [-Wunused-parameter]
+ void MDMA2_vEnableStream(u8 A_u8StreamID)
+                             ^~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c: In function 'MDM2_vCallBack':
+../src/MCAL/DMA/DMA_prg.c:44:24: warning: unused parameter 'A_u8StreamID' [-Wunused-parameter]
+ void MDM2_vCallBack(u8 A_u8StreamID , void (*A_xFptr)(void))
+                        ^~~~~~~~~~~~
+../src/MCAL/DMA/DMA_prg.c:44:46: warning: unused parameter 'A_xFptr' [-Wunused-parameter]
+ void MDM2_vCallBack(u8 A_u8StreamID , void (*A_xFptr)(void))
+                                              ^~~~~~~
+Finished building: ../src/MCAL/DMA/DMA_prg.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   7259	    192	    500	   7951	   1f0f	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+13:27:28 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+13:27:28 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/DMA/DMA_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/DMA/DMA_prg.d" -MT"src/MCAL/DMA/DMA_prg.o" -c -o "src/MCAL/DMA/DMA_prg.o" "../src/MCAL/DMA/DMA_prg.c"
+Finished building: ../src/MCAL/DMA/DMA_prg.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   7291	    192	    532	   8015	   1f4f	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+13:49:51 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+13:49:51 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/APP/DMA_app.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/DMA_app.d" -MT"src/APP/DMA_app.o" -c -o "src/APP/DMA_app.o" "../src/APP/DMA_app.c"
+../src/APP/DMA_app.c: In function 'LED_ON':
+../src/APP/DMA_app.c:19:2: error: too few arguments to function 'MGPIO_vSetPinValue'
+  MGPIO_vSetPinValue(GPIO_PORTA , GPIO_PIN0)
+  ^~~~~~~~~~~~~~~~~~
+In file included from ../src/APP/DMA_app.c:11:0:
+../src/APP/../MCAL/GPIO/GPIO_int.h:82:6: note: declared here
+ void MGPIO_vSetPinValue(u8 A_u8PortID, u8 A_u8PinNum, u8 A_u8Value);
+      ^~~~~~~~~~~~~~~~~~
+../src/APP/DMA_app.c:20:1: error: expected ';' before '}' token
+ }
+ ^
+../src/APP/DMA_app.c: In function 'main':
+../src/APP/DMA_app.c:39:3: error: too few arguments to function 'MDMA_vInit'
+   MDMA_vInit();
+   ^~~~~~~~~~
+In file included from ../src/APP/DMA_app.c:14:0:
+../src/APP/../MCAL/DMA/DMA_int.h:25:6: note: declared here
+ void MDMA_vInit(u8 A_u8ChannelID);
+      ^~~~~~~~~~
+make: *** [src/APP/subdir.mk:74: src/APP/DMA_app.o] Error 1
+13:50:01 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+13:50:01 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/APP/DMA_app.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/DMA_app.d" -MT"src/APP/DMA_app.o" -c -o "src/APP/DMA_app.o" "../src/APP/DMA_app.c"
+../src/APP/DMA_app.c: In function 'LED_ON':
+../src/APP/DMA_app.c:19:2: error: too few arguments to function 'MGPIO_vSetPinValue'
+  MGPIO_vSetPinValue(GPIO_PORTA , GPIO_PIN0)
+  ^~~~~~~~~~~~~~~~~~
+In file included from ../src/APP/DMA_app.c:11:0:
+../src/APP/../MCAL/GPIO/GPIO_int.h:82:6: note: declared here
+ void MGPIO_vSetPinValue(u8 A_u8PortID, u8 A_u8PinNum, u8 A_u8Value);
+      ^~~~~~~~~~~~~~~~~~
+../src/APP/DMA_app.c:20:1: error: expected ';' before '}' token
+ }
+ ^
+make: *** [src/APP/subdir.mk:74: src/APP/DMA_app.o] Error 1
+13:50:13 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+13:50:13 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/APP/DMA_app.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/DMA_app.d" -MT"src/APP/DMA_app.o" -c -o "src/APP/DMA_app.o" "../src/APP/DMA_app.c"
+../src/APP/DMA_app.c: In function 'LED_ON':
+../src/APP/DMA_app.c:19:2: error: too few arguments to function 'MGPIO_vSetPinValue'
+  MGPIO_vSetPinValue(GPIO_PORTA , GPIO_PIN0);
+  ^~~~~~~~~~~~~~~~~~
+In file included from ../src/APP/DMA_app.c:11:0:
+../src/APP/../MCAL/GPIO/GPIO_int.h:82:6: note: declared here
+ void MGPIO_vSetPinValue(u8 A_u8PortID, u8 A_u8PinNum, u8 A_u8Value);
+      ^~~~~~~~~~~~~~~~~~
+make: *** [src/APP/subdir.mk:74: src/APP/DMA_app.o] Error 1
+13:50:34 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+13:50:35 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/APP/DMA_app.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/DMA_app.d" -MT"src/APP/DMA_app.o" -c -o "src/APP/DMA_app.o" "../src/APP/DMA_app.c"
+Finished building: ../src/APP/DMA_app.c
+ 
+Building file: ../src/APP/TFT_app.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/TFT_app.d" -MT"src/APP/TFT_app.o" -c -o "src/APP/TFT_app.o" "../src/APP/TFT_app.c"
+Finished building: ../src/APP/TFT_app.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5527	    216	    564	   6307	   18a3	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+13:55:47 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+13:55:47 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/APP/DMA_app.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/DMA_app.d" -MT"src/APP/DMA_app.o" -c -o "src/APP/DMA_app.o" "../src/APP/DMA_app.c"
+Finished building: ../src/APP/DMA_app.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5523	    216	    564	   6303	   189f	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+13:57:56 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+13:57:57 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5523	    216	    564	   6303	   189f	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+14:09:45 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+14:09:45 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/APP/DMA_app.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/DMA_app.d" -MT"src/APP/DMA_app.o" -c -o "src/APP/DMA_app.o" "../src/APP/DMA_app.c"
+Finished building: ../src/APP/DMA_app.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5519	    216	    564	   6299	   189b	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+14:11:30 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+14:11:31 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/APP/DMA_app.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/DMA_app.d" -MT"src/APP/DMA_app.o" -c -o "src/APP/DMA_app.o" "../src/APP/DMA_app.c"
+Finished building: ../src/APP/DMA_app.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5547	    216	    564	   6327	   18b7	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+08:23:27 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+08:23:28 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+../src/MCAL/UART/UART_prg.c: In function 'MUART_vReceiveString':
+../src/MCAL/UART/UART_prg.c:85:31: error: lvalue required as left operand of assignment
+  while(GET_BIT(USART1->SR , 5)=! 1)
+                               ^
+../src/MCAL/UART/UART_prg.c:88:18: warning: comparison between pointer and integer
+  if(USART1 -> DR == "\n")
+                  ^~
+../src/MCAL/UART/UART_prg.c:88:18: warning: comparison with string literal results in unspecified behavior [-Waddress]
+../src/MCAL/UART/UART_prg.c:92:1: warning: control reaches end of non-void function [-Wreturn-type]
+ }
+ ^
+make: *** [src/MCAL/UART/subdir.mk:20: src/MCAL/UART/UART_prg.o] Error 1
+08:23:47 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+08:23:47 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+../src/MCAL/UART/UART_prg.c: In function 'MUART_vReceiveString':
+../src/MCAL/UART/UART_prg.c:88:18: warning: comparison between pointer and integer
+  if(USART1 -> DR == "\n")
+                  ^~
+../src/MCAL/UART/UART_prg.c:88:18: warning: comparison with string literal results in unspecified behavior [-Waddress]
+../src/MCAL/UART/UART_prg.c:92:1: warning: control reaches end of non-void function [-Wreturn-type]
+ }
+ ^
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building file: ../src/ASSIGNMENTS/IR_SevSeg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/ASSIGNMENTS/IR_SevSeg.d" -MT"src/ASSIGNMENTS/IR_SevSeg.o" -c -o "src/ASSIGNMENTS/IR_SevSeg.o" "../src/ASSIGNMENTS/IR_SevSeg.c"
+Finished building: ../src/ASSIGNMENTS/IR_SevSeg.c
+ 
+Building file: ../src/APP/IR.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/IR.d" -MT"src/APP/IR.o" -c -o "src/APP/IR.o" "../src/APP/IR.c"
+Finished building: ../src/APP/IR.c
+ 
+Building file: ../src/APP/USART_APP.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/USART_APP.d" -MT"src/APP/USART_APP.o" -c -o "src/APP/USART_APP.o" "../src/APP/USART_APP.c"
+Finished building: ../src/APP/USART_APP.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5547	    216	    564	   6327	   18b7	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+08:24:28 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+08:24:28 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+../src/MCAL/UART/UART_prg.c: In function 'MUART_vReceiveString':
+../src/MCAL/UART/UART_prg.c:92:1: warning: control reaches end of non-void function [-Wreturn-type]
+ }
+ ^
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5547	    216	    564	   6327	   18b7	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+08:35:44 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+08:35:45 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+../src/MCAL/UART/UART_prg.c: In function 'MUART_vReceiveString':
+../src/MCAL/UART/UART_prg.c:89:14: warning: implicit declaration of function 'MUSART_u8ReceiveData'; did you mean 'MUART_u8ReceiveData'? [-Wimplicit-function-declaration]
+  while((ch = MUSART_u8ReceiveData()) != '\r' && ch != '\n')
+              ^~~~~~~~~~~~~~~~~~~~
+              MUART_u8ReceiveData
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building file: ../src/ASSIGNMENTS/IR_SevSeg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/ASSIGNMENTS/IR_SevSeg.d" -MT"src/ASSIGNMENTS/IR_SevSeg.o" -c -o "src/ASSIGNMENTS/IR_SevSeg.o" "../src/ASSIGNMENTS/IR_SevSeg.c"
+Finished building: ../src/ASSIGNMENTS/IR_SevSeg.c
+ 
+Building file: ../src/APP/DMA_app.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/DMA_app.d" -MT"src/APP/DMA_app.o" -c -o "src/APP/DMA_app.o" "../src/APP/DMA_app.c"
+Finished building: ../src/APP/DMA_app.c
+ 
+Building file: ../src/APP/IR.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/IR.d" -MT"src/APP/IR.o" -c -o "src/APP/IR.o" "../src/APP/IR.c"
+Finished building: ../src/APP/IR.c
+ 
+Building file: ../src/APP/USART_APP.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/USART_APP.d" -MT"src/APP/USART_APP.o" -c -o "src/APP/USART_APP.o" "../src/APP/USART_APP.c"
+../src/APP/USART_APP.c: In function 'main':
+../src/APP/USART_APP.c:61:14: warning: initialization makes integer from pointer without a cast [-Wint-conversion]
+   u32 DATA = MUART_vReceiveString();
+              ^~~~~~~~~~~~~~~~~~~~
+../src/APP/USART_APP.c:62:18: warning: passing argument 1 of 'MUART_vSendStg' makes pointer from integer without a cast [-Wint-conversion]
+   MUART_vSendStg((u8)DATA);
+                  ^
+In file included from ../src/APP/USART_APP.c:14:0:
+../src/APP/../MCAL/UART/UART_int.h:28:6: note: expected 'u8 * {aka unsigned char *}' but argument is of type 'unsigned char'
+ void MUART_vSendStg(u8 * A_u8PtrData );
+      ^~~~~~~~~~~~~~
+Finished building: ../src/APP/USART_APP.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+./src/MCAL/UART/UART_prg.o: In function `MUART_vReceiveString':
+C:\Users\LOQ\Desktop\ITI\ITI_ARM\ITI_ARM_26\ARM_workspace\TEST_m3\Debug/../src/MCAL/UART/UART_prg.c:89: undefined reference to `MUSART_u8ReceiveData'
+collect2.exe: error: ld returned 1 exit status
+make: *** [makefile:79: TEST_m3.elf] Error 1
+08:36:18 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+08:36:18 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   6815	    176	    576	   7567	   1d8f	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+08:58:30 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+08:58:30 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building file: ../src/APP/USART_APP.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/USART_APP.d" -MT"src/APP/USART_APP.o" -c -o "src/APP/USART_APP.o" "../src/APP/USART_APP.c"
+../src/APP/USART_APP.c: In function 'main':
+../src/APP/USART_APP.c:63:18: warning: cast from pointer to integer of different size [-Wpointer-to-int-cast]
+   MUART_vSendStg((u8)ptr);
+                  ^
+../src/APP/USART_APP.c:63:18: warning: passing argument 1 of 'MUART_vSendStg' makes pointer from integer without a cast [-Wint-conversion]
+In file included from ../src/APP/USART_APP.c:14:0:
+../src/APP/../MCAL/UART/UART_int.h:28:6: note: expected 'u8 * {aka unsigned char *}' but argument is of type 'unsigned char'
+ void MUART_vSendStg(u8 * A_u8PtrData );
+      ^~~~~~~~~~~~~~
+Finished building: ../src/APP/USART_APP.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   6815	    176	    576	   7567	   1d8f	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+08:59:05 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+08:59:05 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building file: ../src/APP/USART_APP.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/USART_APP.d" -MT"src/APP/USART_APP.o" -c -o "src/APP/USART_APP.o" "../src/APP/USART_APP.c"
+../src/APP/USART_APP.c: In function 'main':
+../src/APP/USART_APP.c:63:18: warning: passing argument 1 of 'MUART_vSendStg' from incompatible pointer type [-Wincompatible-pointer-types]
+   MUART_vSendStg(&ptr);
+                  ^
+In file included from ../src/APP/USART_APP.c:14:0:
+../src/APP/../MCAL/UART/UART_int.h:28:6: note: expected 'u8 * {aka unsigned char *}' but argument is of type 'u8 ** {aka unsigned char **}'
+ void MUART_vSendStg(u8 * A_u8PtrData );
+      ^~~~~~~~~~~~~~
+Finished building: ../src/APP/USART_APP.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   6827	    176	    576	   7579	   1d9b	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+08:59:10 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+08:59:11 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   6827	    176	    576	   7579	   1d9b	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+09:03:34 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+09:03:35 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building file: ../src/APP/USART_APP.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/USART_APP.d" -MT"src/APP/USART_APP.o" -c -o "src/APP/USART_APP.o" "../src/APP/USART_APP.c"
+../src/APP/USART_APP.c: In function 'main':
+../src/APP/USART_APP.c:63:18: warning: passing argument 1 of 'MUART_vSendStg' from incompatible pointer type [-Wincompatible-pointer-types]
+   MUART_vSendStg(&ptr);
+                  ^
+In file included from ../src/APP/USART_APP.c:14:0:
+../src/APP/../MCAL/UART/UART_int.h:28:6: note: expected 'u8 * {aka unsigned char *}' but argument is of type 'u8 ** {aka unsigned char **}'
+ void MUART_vSendStg(u8 * A_u8PtrData );
+      ^~~~~~~~~~~~~~
+Finished building: ../src/APP/USART_APP.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   6823	    176	    576	   7575	   1d97	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+09:04:23 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+09:04:23 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   6823	    176	    576	   7575	   1d97	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+09:04:49 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+09:04:50 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/APP/USART_APP.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/USART_APP.d" -MT"src/APP/USART_APP.o" -c -o "src/APP/USART_APP.o" "../src/APP/USART_APP.c"
+Finished building: ../src/APP/USART_APP.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   6791	    176	    576	   7543	   1d77	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+09:09:31 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+09:09:32 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   6779	    176	    576	   7531	   1d6b	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+09:10:50 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+09:10:51 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   6787	    176	    576	   7539	   1d73	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+09:11:15 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+09:11:16 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   6787	    176	    576	   7539	   1d73	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+09:13:49 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+09:13:49 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/APP/USART_APP.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/USART_APP.d" -MT"src/APP/USART_APP.o" -c -o "src/APP/USART_APP.o" "../src/APP/USART_APP.c"
+Finished building: ../src/APP/USART_APP.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5563	    176	    576	   6315	   18ab	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+09:15:36 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+09:15:37 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5579	    176	    576	   6331	   18bb	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+09:17:11 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+09:17:11 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/APP/USART_APP.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/USART_APP.d" -MT"src/APP/USART_APP.o" -c -o "src/APP/USART_APP.o" "../src/APP/USART_APP.c"
+../src/APP/USART_APP.c: In function 'main':
+../src/APP/USART_APP.c:47:5: warning: unused variable 'ptr' [-Wunused-variable]
+  u8*ptr = NULL;
+     ^~~
+Finished building: ../src/APP/USART_APP.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5579	    176	    576	   6331	   18bb	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
+09:19:05 **** Incremental Build of configuration Debug for project ITI_ARM ****
+make all 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "ITI_ARM.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5975	    160	    476	   6611	   19d3	ITI_ARM.elf
+Finished building: ITI_ARM.siz
+ 
+09:19:06 **** Incremental Build of configuration Debug for project TEST_m3 ****
+make all 
+Building file: ../src/MCAL/UART/UART_prg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
+Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building target: TEST_m3.elf
+Invoking: Cross ARM GNU C++ Linker
+arm-none-eabi-g++ -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -T mem.ld -T libs.ld -T sections.ld -nostartfiles -Xlinker --gc-sections -L"../ldscripts" -Wl,-Map,"TEST_m3.map" --specs=nano.specs -o "TEST_m3.elf"  ./system/src/stm32f1-stdperiph/misc.o ./system/src/stm32f1-stdperiph/stm32f10x_gpio.o ./system/src/stm32f1-stdperiph/stm32f10x_rcc.o  ./system/src/newlib/_cxx.o ./system/src/newlib/_exit.o ./system/src/newlib/_sbrk.o ./system/src/newlib/_startup.o ./system/src/newlib/_syscalls.o ./system/src/newlib/assert.o  ./system/src/diag/Trace.o ./system/src/diag/trace_impl.o  ./system/src/cortexm/_initialize_hardware.o ./system/src/cortexm/_reset_hardware.o ./system/src/cortexm/exception_handlers.o  ./system/src/cmsis/system_stm32f10x.o ./system/src/cmsis/vectors_stm32f10x.o  ./src/RTOS/RTOS_prg.o  ./src/MCAL/UART/UART_prg.o  ./src/MCAL/SYSTICK/SYSTICK_prg.o  ./src/MCAL/SPI/SPI_prg.o  ./src/MCAL/RCC/RCC_prg.o  ./src/MCAL/NVIC/NVIC_prg.o  ./src/MCAL/GPIO/GPIO_prg.o  ./src/MCAL/EXTI/EXTI_prg.o  ./src/MCAL/DMA/DMA_prg.o  ./src/MCAL/AFIO/AFIO_prg.o  ./src/HAL/TFT/TFT_prg.o  ./src/HAL/S2P/S2P_prg.o  ./src/HAL/LedMatrix/LedMatrix_prg.o  ./src/HAL/DAC/DAC_prg.o  ./src/ASSIGNMENTS/IR_SevSeg.o ./src/ASSIGNMENTS/assig2.o ./src/ASSIGNMENTS/assig3.o ./src/ASSIGNMENTS/assig5_STP.o  ./src/APP/AFIO_APP.o ./src/APP/AFIO_sevSeg.o ./src/APP/DAC.o ./src/APP/DELAY.o ./src/APP/DMA_app.o ./src/APP/EXTI_APP.o ./src/APP/FRTOS_semaph.o ./src/APP/IR.o ./src/APP/LED_LAB2.o ./src/APP/LedMatrix.o ./src/APP/NVIC_Test.o ./src/APP/SPI_app.o ./src/APP/TFT_app.o ./src/APP/USART_APP.o ./src/APP/delay_interrupt.o ./src/APP/lab.o ./src/APP/os_app.o ./src/APP/sevSeg.o ./src/APP/tasks_commu.o   
+Finished building target: TEST_m3.elf
+ 
+Invoking: Cross ARM GNU Create Flash Image
+arm-none-eabi-objcopy -O ihex "TEST_m3.elf"  "TEST_m3.hex"
+Finished building: TEST_m3.hex
+ 
+Invoking: Cross ARM GNU Print Size
+arm-none-eabi-size --format=berkeley "TEST_m3.elf"
+   text	   data	    bss	    dec	    hex	filename
+   5575	    176	    576	   6327	   18b7	TEST_m3.elf
+Finished building: TEST_m3.siz
+ 
