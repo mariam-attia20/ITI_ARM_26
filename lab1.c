@@ -1,7 +1,5 @@
 #include <stdio.h>
 
-
-
 void counter (void){
     int counter = 0 ;
     counter++;

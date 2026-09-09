@@ -1,9 +1,33 @@
-09:19:06 **** Incremental Build of configuration Debug for project TEST_m3 ****
+23:31:57 **** Incremental Build of configuration Debug for project TEST_m3 ****
 make all 
 Building file: ../src/MCAL/UART/UART_prg.c
 Invoking: Cross ARM GNU C Compiler
 arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/MCAL/UART/UART_prg.d" -MT"src/MCAL/UART/UART_prg.o" -c -o "src/MCAL/UART/UART_prg.o" "../src/MCAL/UART/UART_prg.c"
 Finished building: ../src/MCAL/UART/UART_prg.c
+ 
+Building file: ../src/ASSIGNMENTS/IR_SevSeg.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/ASSIGNMENTS/IR_SevSeg.d" -MT"src/ASSIGNMENTS/IR_SevSeg.o" -c -o "src/ASSIGNMENTS/IR_SevSeg.o" "../src/ASSIGNMENTS/IR_SevSeg.c"
+Finished building: ../src/ASSIGNMENTS/IR_SevSeg.c
+ 
+Building file: ../src/APP/DMA_app.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/DMA_app.d" -MT"src/APP/DMA_app.o" -c -o "src/APP/DMA_app.o" "../src/APP/DMA_app.c"
+Finished building: ../src/APP/DMA_app.c
+ 
+Building file: ../src/APP/IR.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/IR.d" -MT"src/APP/IR.o" -c -o "src/APP/IR.o" "../src/APP/IR.c"
+Finished building: ../src/APP/IR.c
+ 
+Building file: ../src/APP/USART_APP.c
+Invoking: Cross ARM GNU C Compiler
+arm-none-eabi-gcc -mcpu=cortex-m3 -mthumb -Og -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections -ffreestanding -fno-move-loop-invariants -Wall -Wextra  -g3 -DDEBUG -DUSE_FULL_ASSERT -DTRACE -DOS_USE_TRACE_SEMIHOSTING_DEBUG -DSTM32F10X_MD -DUSE_STDPERIPH_DRIVER -DHSE_VALUE=8000000 -I"../include" -I"../system/include" -I"../system/include/cmsis" -I"../system/include/stm32f1-stdperiph" -std=gnu11 -MMD -MP -MF"src/APP/USART_APP.d" -MT"src/APP/USART_APP.o" -c -o "src/APP/USART_APP.o" "../src/APP/USART_APP.c"
+../src/APP/USART_APP.c: In function 'main':
+../src/APP/USART_APP.c:47:5: warning: unused variable 'ptr' [-Wunused-variable]
+  u8*ptr = NULL;
+     ^~~
+Finished building: ../src/APP/USART_APP.c
  
 Building target: TEST_m3.elf
 Invoking: Cross ARM GNU C++ Linker
@@ -21,5 +45,5 @@ arm-none-eabi-size --format=berkeley "TEST_m3.elf"
 Finished building: TEST_m3.siz
  
 
-09:19:07 Build Finished (took 798ms)
+23:32:00 Build Finished (took 2s.822ms)
 
